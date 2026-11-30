@@ -22,6 +22,9 @@ Stack completo de skills de M.L.O Growth, ordenado por categorías. Reúne las d
 
 **Total: 105 skills** (excluidas las herramientas genéricas de Anthropic: docx, pdf, pptx, xlsx, etc.).
 
+## Documentos
+- `SOP-Volumen-Creativo.html` — procedimiento para calcular y presentar el volumen creativo de una marca (va con la skill `mlo-estratega-creativo`).
+
 ## Árbol
 ```
 01-creative-strategy/
@@ -142,4 +145,4 @@ Stack completo de skills de M.L.O Growth, ordenado por categorías. Reúne las d
   voz-moncho-moreno/
 ```
 
-_Fuente: ~/.claude/skills + librería de skills de Claude · export ordenado 2026-08-27 · 2026-09-29: añadidas 7 skills + 05-reporting desde growthmlo-code/creative-scale-repository-skills._
+_Fuente: ~/.claude/skills + librería de skills de Claude · export ordenado 2026-08-27 · 2026-09-29: añadidas 7 skills + 05-reporting desde growthmlo-code/creative-scale-repository-skills · 2026-11-30: actualizada `mlo-estratega-creativo` a la v2 (documento de volumen de 9 bloques + `reference/ejemplo-volumen-creativo.html`) y añadido `SOP-Volumen-Creativo.html`, ambos desde growthmlo-code/creative-scale-repository-skills._
